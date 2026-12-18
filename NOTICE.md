@@ -32,7 +32,7 @@ If you publish a modified version or a fork, you must:
 
 1. Give it a different name that cannot be confused with Keisan.
 2. Replace the app icon and logo with your own.
-3. Use a different application ID (package name) from `com.example.keisan`.
+3. Use a different application ID (package name) from `com.yugentech.keisan`.
 4. Not suggest that your version is made or endorsed by Yugen Tech.
 
 You may still say that your project is "based on Keisan" with a link to this
