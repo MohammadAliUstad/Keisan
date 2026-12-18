@@ -26,16 +26,6 @@ Keisan is a lightweight calculator for everyday sums. Big, clear buttons, a simp
 
 ---
 
-## 📱 Screenshots
-
-<p align="center">
-  <img src="Screenshots/IMG_0339.JPG" alt="Keisan screenshot" width="32.6%"/>
-  <img src="Screenshots/IMG_0341.JPG" alt="Keisan screenshot" width="32.6%"/>
-  <img src="Screenshots/IMG_0343.JPG" alt="Keisan screenshot" width="32.6%"/>
-</p>
-
----
-
 ## Technical Architecture
 
 Keisan follows MVVM, with the calculator's state and actions held in one ViewModel.
